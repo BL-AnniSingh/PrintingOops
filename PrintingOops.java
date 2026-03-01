@@ -1,6 +1,7 @@
 public class PrintingOops {
     public static void main(String[] args) {
         System.out.println("OOPS");
+        System.out.println("OOPS");
     }
     
 }
